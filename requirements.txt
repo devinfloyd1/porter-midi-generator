@@ -1,0 +1,5 @@
+# No external dependencies — pure Python 3.8+
+# The MIDI writer is built from scratch using only the standard library.
+
+# Optional: install mido if you want to inspect/edit the output files programmatically
+# mido>=1.3.0
